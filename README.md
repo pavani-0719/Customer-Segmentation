@@ -36,6 +36,17 @@ The project helps identify different customer segments, understand purchasing be
 | 3 | Careful Spenders |
 | 4 | Low-Income, Low-Spending Customers |
 
+## 📸 Project Screenshots
+
+### Dashboard
+![ShopInsight Dashboard](screenshots/dashboard1.png,dashboard2.png,dashboard3.png)
+
+### Customer Segmentation
+![Customer Clusters](screenshots/customer_segments.png)
+
+### Elbow Method
+![Elbow Method](screenshots/elbow_method.png)
+
 ## ✨ Key Features
 
 - Customer data analysis
